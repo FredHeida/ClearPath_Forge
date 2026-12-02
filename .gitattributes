@@ -1,0 +1,4 @@
+# ClearPath Forge Studio store
+*.md text eol=lf
+*.json text eol=lf
+specifications/*/attachments/** filter=lfs diff=lfs merge=lfs -text
